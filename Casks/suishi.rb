@@ -2,8 +2,7 @@ cask "suishi" do
   version "1.7.0"
   sha256 "57adb227f27afc427e0477fe1fb8a6b309f79c7fcbabeed2d1b204d296ed7b63"
 
-  url "https://github.com/Panmax/suishi/releases/download/v#{version}/Suishi-#{version}.dmg",
-      verified: "github.com/Panmax/suishi/"
+  url "https://github.com/Panmax/suishi/releases/download/v#{version}/Suishi-#{version}.dmg"
   name "Suishi"
   name "岁时"
   desc "Menu bar Chinese lunar calendar, holidays, anniversaries, and daily todos"
@@ -15,7 +14,7 @@ cask "suishi" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "岁时.app"
 
