@@ -1,6 +1,6 @@
 cask "suishi" do
-  version "1.8.0"
-  sha256 "40129459d329acb6291e1ff616676578a0be922af139dfd655d7a46eceb0c6a9"
+  version "1.9.0"
+  sha256 "c024ca30c2db718e563e7514a6023657150f14ef4c14a0c0ade57fdc06dad679"
 
   url "https://github.com/Panmax/suishi/releases/download/v#{version}/Suishi-#{version}.dmg"
   name "Suishi"
